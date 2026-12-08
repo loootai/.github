@@ -1,76 +1,56 @@
-<img src="banner.png" alt="looot: one key for 2,500+ data endpoints" width="100%">
+<p align="center">
+  <img src="open-source-banner.png" alt="looot. Open source for the agent stack. 40+ open-source projects." width="100%">
+</p>
 
-**[Showcase](https://loootai.github.io/showcase/)**: every repo built on looot in one gallery, with prices.
+<h1 align="center">Open source for the agent stack</h1>
 
-looot gives an AI agent one key and one prepaid balance for 2,500+ data API endpoints from 90+ providers: work emails, phone numbers, company and people search, Google results, web pages, news, LinkedIn profiles, local businesses. The agent searches the catalog, sees the price before it runs, and pays per call. A failed call costs nothing. Top up from $5, no subscription.
+<p align="center">
+  <a href="https://loootai.github.io/showcase/">Explore the showcase</a> · <a href="https://github.com/loootai/looot">Build a connector</a> · <a href="https://docs.looot.ai">Read the docs</a> · <a href="https://www.linkedin.com/company/looot/">Follow us on LinkedIn</a>
+</p>
 
-### Install
+We build open-source alternatives for familiar SaaS workflows, from enrichment tables and CRM to SEO and buying signals. Across **40+ open-source projects**, we publish apps, SDKs, connectors, and the building blocks for agent workflows.
+
+Our goal is to open source the stack underneath those apps, so you can inspect a connector, adapt a workflow, or build your own agent harness. [looot](https://looot.ai) gives agents the largest data provider catalog, with **330+ providers** and a tool router that shows the price before a call.
+
+## Open-source SaaS alternatives
+
+| Project | What you can build |
+| --- | --- |
+| [Tables](https://github.com/loootai/looot-tables) | An enrichment spreadsheet that can find work emails, fill company data, and track spend per sheet. |
+| [CRM](https://github.com/loootai/looot-crm) | A pipeline that keeps companies, people, and buying signals together. |
+| [SEO](https://github.com/loootai/looot-seo) | A self-hosted workspace for keyword research, rank tracking, and backlinks. |
+| [Intent](https://github.com/loootai/looot-intent) | A ranked account list with the evidence behind each score. |
+| [Signals](https://github.com/loootai/looot-signals) | A feed of hiring, funding, and leadership changes with sources. |
+| [Lookalike](https://github.com/loootai/looot-lookalike) | A company search that starts with your best accounts and explains each match. |
+| [Reviews](https://github.com/loootai/looot-reviews) | A workspace that groups reviews by theme and tracks ratings over time. |
+| [Monitor](https://github.com/loootai/looot-monitor) | An inbox for mentions, page changes, and other alerts. |
+
+[Browse all projects](https://github.com/orgs/loootai/repositories) · [See the showcase](https://loootai.github.io/showcase/)
+
+## Build with looot
+
+| Start here | What you get |
+| --- | --- |
+| [Open connectors](https://github.com/loootai/looot) | The MIT-licensed JSON connector format and runner. Add a provider in one pull request. |
+| [Eve](https://github.com/loootai/eve) | An open framework for building agents. |
+| [MCP](https://github.com/loootai/looot-mcp) and [agent integrations](https://github.com/loootai/looot-agent-integrations) | Setup for coding agents and other MCP clients. |
+| [Agent skills](https://github.com/loootai/looot-skills) and [workflow skills](https://github.com/loootai/gtm-skills) | Reusable workflows for research, enrichment, and prospecting. |
+| [TypeScript](https://github.com/loootai/looot-js) and [Python](https://github.com/loootai/looot-python) | SDKs for searching and running data jobs. |
+| [Automation workflows](https://github.com/loootai/looot-n8n-workflows) | Importable workflows for email lookup, company research, and rank checks. |
+
+## Connect your agent
+
+The [hosted catalog](https://looot.ai/public-catalog) covers 4,500+ data APIs. Agents can search for a tool, inspect pricing, and call it through MCP, the CLI, or HTTP.
 
 ```bash
-# Claude Code, or any MCP client (browser sign-in, no key in config)
 claude mcp add --transport http looot https://api.looot.ai/mcp
-
-# CLI
-npm install -g looot
 ```
 
-REST: `POST https://api.looot.ai/v1/runs` with a bearer token. Docs at [docs.looot.ai](https://docs.looot.ai).
+[Setup instructions](https://looot.ai/skill.md) · [API docs](https://docs.looot.ai) · [looot.ai](https://looot.ai)
 
-### Repos
-
-| Use looot from | Repo |
-| --- | --- |
-| MCP clients | [looot-mcp](https://github.com/loootai/looot-mcp) |
-| Claude Code, Codex, Cursor plugin | [looot-plugin](https://github.com/loootai/looot-plugin) |
-| Agent skills (`npx skills add loootai/looot-skills`) | [looot-skills](https://github.com/loootai/looot-skills) |
-| GTM workflow skills (`npx skills add loootai/gtm-skills`) | [gtm-skills](https://github.com/loootai/gtm-skills) |
-| Reverse engineer a product, rebuild it on looot (`npx skills@1.7.0 add loootai/reverse-engineer`) | [reverse-engineer](https://github.com/loootai/reverse-engineer) |
-| TypeScript and Python | [looot-js](https://github.com/loootai/looot-js), [looot-python](https://github.com/loootai/looot-python) |
-| Vercel AI SDK, LangChain | [looot-ai-sdk](https://github.com/loootai/looot-ai-sdk), [langchain-looot](https://github.com/loootai/langchain-looot) |
-| n8n, Activepieces, Dify | [n8n-nodes-looot](https://github.com/loootai/n8n-nodes-looot), [looot-activepieces](https://github.com/loootai/looot-activepieces), [looot-dify](https://github.com/loootai/looot-dify) |
-| Zapier, Make | [looot-zapier](https://github.com/loootai/looot-zapier), [looot-make](https://github.com/loootai/looot-make) |
-| Attio, HubSpot, Twenty CRM | [looot-attio](https://github.com/loootai/looot-attio), [looot-hubspot](https://github.com/loootai/looot-hubspot), [twenty-app-looot](https://github.com/loootai/twenty-app-looot) |
-| Instantly (find, verify, load a campaign) | [looot-instantly](https://github.com/loootai/looot-instantly) |
-| Clay (HTTP API column recipes) | [looot-clay-templates](https://github.com/loootai/looot-clay-templates) |
-| VS Code, JetBrains, Zed | [looot-vscode](https://github.com/loootai/looot-vscode), [looot-jetbrains](https://github.com/loootai/looot-jetbrains), [looot-zed](https://github.com/loootai/looot-zed) |
-| GitHub Actions | [looot-action](https://github.com/loootai/looot-action) |
-| Chrome side panel | [looot-chrome](https://github.com/loootai/looot-chrome) |
-| Docker images: CLI, MCP bridge | [looot-docker](https://github.com/loootai/looot-docker) |
-
-| Start from a template | Repo |
-| --- | --- |
-| Domains in, verified work emails out (CSV) | [looot-lead-gen-agent](https://github.com/loootai/looot-lead-gen-agent) |
-| Weekly Google rank report for a keyword list | [looot-seo-monitor](https://github.com/loootai/looot-seo-monitor) |
-| Open-source Clay-style enrichment tables (Next.js + Supabase) | [looot-tables](https://github.com/loootai/looot-tables) |
-| Buying signals on target accounts: news, hiring, page changes (Next.js + Supabase) | [looot-watchlist](https://github.com/loootai/looot-watchlist) |
-| Local businesses for agencies: Maps search, website gaps, verified emails (Next.js + Supabase) | [looot-local-leads](https://github.com/loootai/looot-local-leads) |
-| Brand and competitor monitoring: mentions, Google results, page diffs, reviews, with a cap per monitor (Next.js + Supabase) | [looot-monitor](https://github.com/loootai/looot-monitor) |
-| CRM with buying signals built in: pipeline board, contact enrichment, an intent score per account, quote before every call (Next.js + Supabase) | [looot-crm](https://github.com/loootai/looot-crm) |
-| SEO workspace: rank tracking, keyword research, SERP snapshots, competitors, backlinks, with a quote before every refresh (Next.js + Supabase) | [looot-seo](https://github.com/loootai/looot-seo) |
-| Add company, email, phone columns to any CSV, quote first | [looot-csv-enrich](https://github.com/loootai/looot-csv-enrich) |
-| n8n workflows on core nodes: email, company research, signup score, rank check | [looot-n8n-workflows](https://github.com/loootai/looot-n8n-workflows) |
-| Recipes: enrichment, research, SEO, scraping | [looot-cookbook](https://github.com/loootai/looot-cookbook) |
-| 12 use cases with prices and copy-paste prompts | [awesome-looot-use-cases](https://github.com/loootai/awesome-looot-use-cases) |
-| Open-source GTM engineering tools, curated | [awesome-gtm](https://github.com/loootai/awesome-gtm) |
-| The whole catalog as a 3D map ([open it](https://loootai.github.io/catalog-galaxy/)) | [catalog-galaxy](https://github.com/loootai/catalog-galaxy) |
-| GPT Researcher retriever plugin | [gptr-looot-retriever](https://github.com/loootai/gptr-looot-retriever) |
-
-### Open-source alternatives built on looot
-
-Paid GTM products rebuilt on one looot key, each with a demo mode and a CLI. The price shows before every run.
-
-| Repo | Replaces | Typical run at list price |
-| --- | --- | --- |
-| [looot-intent](https://github.com/loootai/looot-intent) | 6sense | $0.18 per account |
-| [looot-score](https://github.com/loootai/looot-score) | MadKudu | $0.83 to $1.67 per 100 leads |
-| [looot-reveal](https://github.com/loootai/looot-reveal) | RB2B, Clearbit Reveal | about $0.08 per 100 new IPs |
-| [looot-techstack](https://github.com/loootai/looot-techstack) | BuiltWith, Wappalyzer | $1.89 per 100 domains |
-| [looot-signals](https://github.com/loootai/looot-signals) | TheirStack, Harmonic | up to $0.53 per run of five triggers |
-| [looot-lookalike](https://github.com/loootai/looot-lookalike) | Ocean.io | up to $0.21 for 6 seeds |
-| [looot-ads](https://github.com/loootai/looot-ads) | Foreplay | about $0.11 for 5 competitors |
-| [looot-reviews](https://github.com/loootai/looot-reviews) | ReviewTrackers | up to $0.015 for 5 companies on Google Maps |
-| [looot-battlecards](https://github.com/loootai/looot-battlecards) | Klue, Crayon | $0.076 for 5 competitors |
-| [looot-mentions](https://github.com/loootai/looot-mentions) | Brand24, Mention | $0.0066 per keyword per run |
-| [looot-warm-leads](https://github.com/loootai/looot-warm-leads) | Gojiberry | up to $0.25 per run (new role only), $0.65 with hiring and funding triggers |
-
-[looot.ai](https://looot.ai) · [Docs](https://docs.looot.ai) · [Privacy](https://looot.ai/privacy) · [Terms](https://looot.ai/terms) · [Contact](https://looot.ai/contact)
+<a href="https://github.com/loootai/looot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/loootai/looot/main/assets/looot-hero-dark.png">
+    <img src="https://raw.githubusercontent.com/loootai/looot/main/assets/looot-hero-light.png" alt="How looot connects an agent to data providers through open connectors" width="100%">
+  </picture>
+</a>
