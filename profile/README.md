@@ -10,7 +10,7 @@
 
 ## Our vision
 
-Our vision is to build the largest open-source collection of SaaS alternatives for AI agents. Today there are **40+ open-source projects**, from enrichment tables and CRM to SEO and buying signals. The [MIT-licensed connector framework and execution engine](https://github.com/loootai/looot) lets you run the included connectors locally with your own provider keys.
+Our vision is to build the largest open-source collection of SaaS alternatives for AI agents. Today there are **40+ open-source projects**, from enrichment tables and CRM to SEO and buying signals.
 
 We want to open source the building blocks underneath those apps, too. That means the connector format, the tools agents call, and the harness that runs their workflows. The hosted looot router gives those apps one API key and one prepaid wallet for data calls across the largest data provider catalog for agents, with **330+ providers**.
 
@@ -40,6 +40,8 @@ Anyone can fork a project, edit it, or build on top of it under its license. Sel
 
 ## Build with looot
 
+Run the included [open-source connectors](https://github.com/loootai/looot) locally with your own provider keys.
+
 | Start here | What you get |
 | --- | --- |
 | [Open connectors](https://github.com/loootai/looot) | The MIT-licensed JSON connector format and runner. Add a provider in one pull request. |
@@ -59,7 +61,7 @@ In the example above, $10 of data calls brings the monthly total to **$15**. Hos
 
 ## Connect your agent
 
-The [hosted catalog](https://looot.ai/public-catalog) covers 4,500+ data APIs. Agents can search for a tool, inspect pricing, and call it through MCP, the CLI, or HTTP.
+Start with **$2 free** when you sign in and choose a workspace, once per person. The [hosted catalog](https://looot.ai/public-catalog) covers 4,500+ data APIs. Agents can search for a tool, inspect pricing, and call it through MCP, the CLI, or HTTP.
 
 ```bash
 claude mcp add --transport http looot https://api.looot.ai/mcp
