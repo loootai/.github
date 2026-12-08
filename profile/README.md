@@ -10,7 +10,7 @@
 
 ## Our vision
 
-Our vision is to build the largest open-source collection of SaaS alternatives for AI agents. Today there are **40+ open-source projects**, from enrichment tables and CRM to SEO and buying signals.
+Our vision is to build the largest open-source collection of SaaS alternatives for AI agents. Today there are **40+ open-source projects**, from enrichment tables and CRM to SEO and buying signals. The [MIT-licensed connector framework and execution engine](https://github.com/loootai/looot) lets you run the included connectors locally with your own provider keys.
 
 We want to open source the building blocks underneath those apps, too. That means the connector format, the tools agents call, and the harness that runs their workflows. The hosted looot router gives those apps one API key and one prepaid wallet for data calls across the largest data provider catalog for agents, with **330+ providers**.
 
